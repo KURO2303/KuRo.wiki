@@ -14,7 +14,7 @@ ID: Ducbui2005hadd
 
 Chữ ký:
 
-Bài tập lớn: Bài 01
+Bài tập lớn: Bài 01: 
 Xây dựng ứng dụng quản lý khách sạn.
 
 Yêu cầu:
