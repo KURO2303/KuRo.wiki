@@ -34,5 +34,7 @@ Yêu cầu:
 
 
 Sơ đồ khối:
+![image](https://github.com/KURO2303/KuRo/assets/160729722/fad48956-e179-4ced-a948-d597572982bf)
+
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
 
