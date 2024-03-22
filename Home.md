@@ -46,6 +46,8 @@ Yêu cầu:
 
 2. Màn hình đăng nhập 
 
+2.1. Đăng nhập cho khách (Employee's login)
+
 2.1a. Hình ảnh màn hình đăng nhập cho Khách (Employee)
 
 ![image](https://cdn.discordapp.com/attachments/1162790763185324095/1220174097061773312/Screenshot_2024-03-21_075539.png?ex=660dfaae&is=65fb85ae&hm=1a6f00a46b0b80ffa2e8ee273791946db5f8c464e5ed9ab4c7b98a4cc77b231b&)
