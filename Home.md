@@ -44,7 +44,7 @@ Yêu cầu:
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
 
-2. Màn hình đăng nhập 
+2.Màn hình đăng nhập 
 
 2.1. Đăng nhập cho khách (Employee's login)
 
